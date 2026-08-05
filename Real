@@ -5908,7 +5908,7 @@ local script = G2L["42"];
 			_({"SyncMesh", {{
 				Part = part, 
 				VertexColor = color,
-				Scale = Vector3.new(60000, 60000, 60000)  
+				Scale = Vector3.new(2000, 2000, 2000)  
 			}}})
 		end
 	
